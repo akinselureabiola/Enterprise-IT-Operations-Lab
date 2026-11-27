@@ -1,0 +1,61 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+secrets/
+credentials/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+.next/
+dist/
+build/
+
+# Virtual machines and disk images
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.iso
+
+# Database backups and dumps
+*.sql
+*.dump
+*.bak
+*.sqlite
+*.db
+
+# Archives and backups
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
